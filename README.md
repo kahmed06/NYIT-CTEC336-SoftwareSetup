@@ -12,9 +12,9 @@ Follow the instructions for your operating system to install the latest versions
 5. Open **PowerShell** (search "PowerShell" in the Start menu), navigate to **CTEC336_Software**, and run:
    ```powershell
    ls
- Check whether you see all three files.
+    Check whether you see all three files.
 
-6. Now run another powershell command:
+6. Now run following two commands:
    ```powershell
    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
    .\setup.ps1

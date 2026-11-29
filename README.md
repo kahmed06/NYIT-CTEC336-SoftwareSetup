@@ -7,11 +7,17 @@ Follow the instructions for your operating system to install the latest versions
 ## Option A: Windows Setup
 1. Click the green **Code** button above and select **Download ZIP** (or clone this repo).
 2. Extract the ZIP folder.
-3. Open **PowerShell** (search "PowerShell" in the Start menu), navigate to the extracted folder, and run:
+3. Create a new folder named **CTEC336_Software**
+4. Copy the files **Brewfile**, **README.md** and **setup** from the extracted folder to **CTEC336_Software**.
+5. Open **PowerShell** (search "PowerShell" in the Start menu), navigate to **CTEC336_Software**, and run:
+   ```powershell
+   ls
+ Check whether you see all three files
+6. Now run another powershell command:
    ```powershell
    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
    .\setup.ps1
-4. Follow any on-screen prompts to set your MySQL root password.
+7. Follow any on-screen prompts to set your MySQL root password.
 
 ## Option B: Mac Setup
 1. Open the Terminal app (`Cmd + Space`, type `Terminal`).

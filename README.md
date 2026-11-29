@@ -1,6 +1,4 @@
-# NYIT-CTEC336-SoftwareSetup
-Software setup for CTEC336 course
-# Course Software Setup (MySQL + PyCharm)
+# Course Software Setup 
 
 Follow the instructions for your operating system to install the latest versions of **MySQL Server**, **MySQL Workbench**, **Python**, and **PyCharm**.
 

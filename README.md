@@ -13,13 +13,13 @@ Follow the instructions for your operating system to install the latest versions
    ```powershell
    ls
 
-Check whether you see all three files.
+6. Check whether you see all three files.
 
-6. Now run following two commands:
+7. Now run following two commands:
    ```powershell
    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
    .\setup.ps1
-7. Follow any on-screen prompts to set your MySQL root password.
+8. Follow any on-screen prompts to set your MySQL root password.
 
 ## Option B: Mac Setup
 1. Open the Terminal app (`Cmd + Space`, type `Terminal`).

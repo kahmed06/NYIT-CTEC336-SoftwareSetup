@@ -16,11 +16,9 @@ Follow the instructions for your operating system to install the latest versions
 4. Follow any on-screen prompts to set your MySQL root password.
 
 ## Option B: Mac Setup
-Open the Terminal app (Cmd + Space, type Terminal).
-
-If you do not have Homebrew installed, run:
-
-Bash
+1. Open the Terminal app (Cmd + Space, type Terminal).
+2. If you do not have Homebrew installed, run:
+```Bash
 /bin/bash -c "$(curl -fsSL [https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh](https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh))"
 Download or clone this repository, navigate into the folder in Terminal, and run:
 

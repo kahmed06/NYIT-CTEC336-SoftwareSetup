@@ -15,7 +15,7 @@ Follow the instructions for your operating system to install the latest versions
    .\setup.ps1
 4. Follow any on-screen prompts to set your MySQL root password.
 
-Option B: Mac Setup
+## Option B: Mac Setup
 Open the Terminal app (Cmd + Space, type Terminal).
 
 If you do not have Homebrew installed, run:

@@ -21,8 +21,8 @@ Follow the instructions for your operating system to install the latest versions
    ```bash
    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 3. Download or clone this repository, navigate into the folder in Terminal, and run:
-```bash
+   ```bash
 brew bundle
 4. Set your MySQL root password by running:
-```bash
+   ```bash
 mysql_secure_installation

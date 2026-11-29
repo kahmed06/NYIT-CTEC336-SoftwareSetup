@@ -13,7 +13,7 @@ Follow the instructions for your operating system to install the latest versions
    ```powershell
    ls
 
-   Check whether you see all three files.
+Check whether you see all three files.
 
 6. Now run following two commands:
    ```powershell
